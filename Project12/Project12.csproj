@@ -72,6 +72,9 @@
 	  <MauiXaml Update="Views\SignUpPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	  <MauiXaml Update="Views\SignUpPic.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	</ItemGroup>
 	<PropertyGroup Condition="'$(TargetFramework)'=='net9.0-android'">
 		<RuntimeIdentifiers>android-arm64</RuntimeIdentifiers>

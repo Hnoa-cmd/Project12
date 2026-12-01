@@ -8,7 +8,7 @@
 
     <ShellContent
         Title="Sign In"
-        ContentTemplate="{DataTemplate views:SignInPage}"
-        Route="SignInPage" />
+        ContentTemplate="{DataTemplate views:SignUpPic}"
+        Route="SignUpPic" />
 
 </Shell>
